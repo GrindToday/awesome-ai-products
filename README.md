@@ -6,6 +6,7 @@ Some commercial products already existing on the market, which seem cool to me a
 * [TeslaWraps](https://teslawraps.design/) - Browser Tesla Paint Shop wrap designer with 3D preview and PNG export; core editing free without an account.
 
 * [invideo](https://invideo.io/ai/) - With InVideo AI, you can turn any content or idea into video, instantly 🚀.
+* [LobbyClip](https://www.lobbyclip.com/) - Two-photo hotel-lobby duo videos for friends, couples or pets; free layout previews and paid 480p/720p MP4 generation.
 * [GrokVideo Studio](https://grokvideogenerator.dev/) - Independent text/image-to-video app using the Grok Imagine API (not affiliated with xAI or X); free trial credits.
 - [Alors On Danse Video Maker](https://alorsondansevideo.com): Independent AI: two photos → 13s studio dance video (Paid; not affiliated with Stromae/TikTok)
 - [Bad Times AI](https://badtimesai.dev): Independent AI dance effect: one photo → 14–15s portrait dance video (Paid from $7.99)
