@@ -7,6 +7,7 @@ Some commercial products already existing on the market, which seem cool to me a
 
 * [invideo](https://invideo.io/ai/) - With InVideo AI, you can turn any content or idea into video, instantly 🚀.
 * [GrokVideo Studio](https://grokvideogenerator.dev/) - Independent text/image-to-video app using the Grok Imagine API (not affiliated with xAI or X); free trial credits.
+* [HappyWan Image to Video](https://happywan.best/image-to-video) - Independent browser studio for Alibaba's HappyWan model: animate photos with first/last frame control into 2–45s 1080p MP4s with native sound (paid credits from $9.90; not affiliated with Alibaba).
 - [Alors On Danse Video Maker](https://alorsondansevideo.com): Independent AI: two photos → 13s studio dance video (Paid; not affiliated with Stromae/TikTok)
 - [Bad Times AI](https://badtimesai.dev): Independent AI dance effect: one photo → 14–15s portrait dance video (Paid from $7.99)
 - [I Found You in the Crowd AI](https://ifoundyouinthecrowdai.com): Independent AI scene effect: two photos → balcony/spotlight meeting video (Paid from $7.99)
@@ -21,13 +22,13 @@ Some commercial products already existing on the market, which seem cool to me a
 
 * [Cleanup pictures](https://cleanup.pictures/) - Remove unwanted objects from photos, people, text, and defects from any picture.
 
-* [resumeworded](https://www.resumeworded.com) - Online resume and Linkedln grader instantly scores your resume and Linkedln profile and gives you detailed feedback on how to get more opportunities and interviews.
+* [resumeworded](https://www.resumeworded.com) - Online resume and LinkedIn grader instantly scores your resume and LinkedIn profile and gives you detailed feedback on how to get more opportunities and interviews.
 
-* [soundraw](https://soundraw.io/) - Soundraw is a music generator for creators. Select the type of music you want genre, instruments, mood, length, etc and let Al generate beautiful songs for you.
+* [soundraw](https://soundraw.io/) - Soundraw is a music generator for creators. Select the type of music you want genre, instruments, mood, length, etc and let AI generate beautiful songs for you.
 
 * [kaiber](https://www.kaiber.ai/) - Transform your ideas into the visual stories of your dreams with our state-of-the-art AI generation engine.
 
-* [copy.ai](https://www.copy.ai/) - "Get a great copy that sells". Copy.ai is an Al-powered copywriter that generates high-quality copy for your business.
+* [copy.ai](https://www.copy.ai/) - "Get a great copy that sells". Copy.ai is an AI-powered copywriter that generates high-quality copy for your business.
 
 * [AgentGPT](https://agentgpt.reworkd.ai) - A tool to give a large language model (chatgpt) a particular task to work on.
 
@@ -36,7 +37,5 @@ Some commercial products already existing on the market, which seem cool to me a
 * [Meetcody](https://www.meetcody.ai/) - Your AI-Assistant for Business.
 
 * [Jasper](https://www.jasper.ai/) - Let Jasper Write Your Marketing Copy For Free. Artificial intelligence makes it fast & easy to create content for your blog, social media, website, and more.
-
-* [literallyanything.io](https://www.literallyanything.io/) - A lightweight free tool which helps building things (websites, apps, documents, etc). 
 
 * [Dr. Gupta](https://www.drgupta.ai/) - Experimental online "doctor of medicine", giving possible health suggestions.
